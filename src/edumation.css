@@ -1,0 +1,54 @@
+body {
+  background: #0b0f19;
+  color: white;
+  font-family: Arial;
+}
+
+.wrapper {
+  text-align: center;
+  padding: 40px;
+}
+
+.tab-bar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.tab-bar button {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  background: #222;
+  color: white;
+}
+
+.tab-bar .active {
+  background: orange;
+}
+
+textarea {
+  width: 80%;
+  height: 150px;
+  margin-top: 10px;
+}
+
+.generate-btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: orange;
+  border: none;
+  cursor: pointer;
+}
+
+.upload-box {
+  border: 2px dashed gray;
+  padding: 40px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.success {
+  margin-top: 40px;
+}                               
